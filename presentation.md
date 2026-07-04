@@ -39,10 +39,10 @@ Slide 6- Long list of items to memorize
 		- _Control_: nucleus
 Slide 6- Comparison
 - Can you give me a table to compare velocity vs acceleration
-	- ![[Pasted image 20260703120941.png]]
+	- ![Table comparing velocity vs acceleration](/images/Pasted%20image%2020260703120941.png)
 - Venn Diagram
 	- Can you give me a Venn diagram to compare scalar vs vector
-	- ![[Pasted image 20260703121501.png]]
+	- ![Venn diagram comparing scalar vs vector](/images/Pasted%20image%2020260703121501.png)
 Slide 7- Memorize a few rules
 - Create a story
 	- Can you create a short story to help me remember the rules of adding, subtracting, multiplying, and dividing fractions
@@ -50,9 +50,9 @@ Slide 7- Memorize a few rules
 Slide 8- Visual Representation
 - Use AI images to help you study if the topic is to identify a picture or you have to draw a picture on the test
 	- Can you create an ERD Diagram with relationships for a finance app that has only users, budgets, and finances tables.
-		- ![[Pasted image 20260703160445.png]]
+		- ![ERD diagram for a finance app with users, budgets, and finances tables](/images/Pasted%20image%2020260703160445.png)
 	- Draw Lewis Dot structure of Nitrate
-		- ![[Pasted image 20260703160650.png]]
+		- ![Lewis Dot structure of Nitrate](/images/Pasted%20image%2020260703160650.png)
 Slide 9- Vocabulary
 - The number one reason why students struggle in school is vocabulary
 - If the vocabulary is too difficult to understand
@@ -70,12 +70,12 @@ Slide 10- How to learn a concepts that are very complicated
 	- 4. Draw it from memory, repeatedly
 	- 5. Anchor branches to function/muscles, not just names
 	- 6. Test yourself with blank templates
-	- ![[Pasted image 20260703165405.png]]
+	- ![Steps to memorize the brachial plexus](/images/Pasted%20image%2020260703165405.png)
 
 Slide 11- How to review for a test
 - Create cheat sheet with the following topic: matter, elements vs compounds, mixtures, separation techniques, etc...
 - Build it in word document file (.docx) or html
-- ![[Pasted image 20260703165614.png]]
+- ![Chemistry cheat sheet covering matter, elements vs compounds, mixtures, and separation techniques](/images/Pasted%20image%2020260703165614.png)
 Slide 12- How to use AI for home school parents or to learn a new subject
 - AI Prompt: “Can you create a curriculum for 10th grade chemistry?”
 - Use AI to teach students about the specific topic for each unit
