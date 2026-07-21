@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mastering AI Tools for Academic Success — Mason Tang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Raleway:wght@500;600;700&family=Montserrat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --cream: #f5f1e4;
+        --cream2: #f1ebe3;
+        --dark: #1b1b1b;
+        --orange: #fb6636;
+        --secondary: #363636;
+        --white: #ffffff;
+        --fd: "Archivo Black", sans-serif;
+        --fb: "Raleway", sans-serif;
+        --fl: "Montserrat", sans-serif;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--dark);
+      }
+
+      /* ── Slides ── */
+      .slide {
+        position: fixed;
+        inset: 0;
+        padding: 5vh 8vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+      }
+      .slide.active {
+        opacity: 1;
+        pointer-events: all;
+      }
+      .slide--dark {
+        background: var(--dark);
+        color: var(--white);
+      }
+      .slide--cream {
+        background: var(--cream);
+        color: var(--dark);
+      }
+
+      /* ── Type ── */
+      .display {
+        font-family: var(--fd);
+        font-size: clamp(2.2rem, 5.2vw, 5.5rem);
+        line-height: 1.08;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+      }
+      .h1 {
+        font-family: var(--fd);
+        font-size: clamp(1.6rem, 3.2vw, 3.2rem);
+        line-height: 1.12;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+      .body {
+        font-family: var(--fb);
+        font-weight: 500;
+        font-size: clamp(1.1rem, 1.8vw, 2rem);
+        line-height: 1.65;
+      }
+      .label {
+        font-family: var(--fl);
+        font-weight: 700;
+        font-size: clamp(1rem, 1.4vw, 1.5rem);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .maxim {
+        font-family: var(--fb);
+        font-weight: 600;
+        font-size: clamp(1.1rem, 1.6vw, 1.8rem);
+        color: var(--orange);
+        letter-spacing: 0.02em;
+      }
+
+      /* ── Section prefix ── */
+      .prefix {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+        margin-bottom: 1.1rem;
+      }
+      .prefix .n {
+        font-family: var(--fb);
+        font-weight: 700;
+        color: var(--orange);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: clamp(1.1rem, 1.9vw, 2rem);
+      }
+      .prefix .t {
+        font-family: var(--fb);
+        font-weight: 600;
+        color: var(--dark);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: clamp(1.1rem, 1.9vw, 2rem);
+      }
+      .slide--dark .prefix .t {
+        color: var(--white);
+      }
+
+      /* ── Spacing helpers ── */
+      .mt1 {
+        margin-top: 0.6rem;
+      }
+      .mt2 {
+        margin-top: 1.2rem;
+      }
+      .mt3 {
+        margin-top: 2rem;
+      }
+      .mt4 {
+        margin-top: 3rem;
+      }
+
+      /* ── Feature list (no bullets) ── */
+      .flist {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+        margin-top: 1rem;
+      }
+      .fitem {
+        font-family: var(--fb);
+        font-weight: 500;
+        font-size: clamp(1.1rem, 1.6vw, 1.9rem);
+        line-height: 1.5;
+        color: var(--secondary);
+      }
+      .fitem b {
+        color: var(--dark);
+        font-weight: 700;
+      }
+      .slide--dark .fitem {
+        color: rgba(255, 255, 255, 0.8);
+      }
+      .slide--dark .fitem b {
+        color: var(--white);
+      }
+      .indent {
+        padding-left: 1.2rem;
+      }
+
+      /* ── 2-col grid ── */
+      .grid2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.1rem 2.5rem;
+        margin-top: 1.4rem;
+      }
+      .grid3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1rem 1.5rem;
+        margin-top: 1.4rem;
+      }
+      .gi-num {
+        font-family: var(--fb);
+        font-weight: 700;
+        color: var(--orange);
+        font-size: clamp(1.1rem, 1.9vw, 2.2rem);
+        letter-spacing: 0.05em;
+      }
+      .gi-title {
+        font-family: var(--fb);
+        font-weight: 700;
+        font-size: clamp(1rem, 1.5vw, 1.7rem);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--dark);
+        margin-top: 0.1rem;
+      }
+      .gi-desc {
+        font-family: var(--fb);
+        font-weight: 500;
+        font-size: clamp(1rem, 1.4vw, 1.6rem);
+        color: var(--secondary);
+        margin-top: 0.25rem;
+        line-height: 1.4;
+      }
+
+      /* ── Cover slide extras ── */
+      .cover-year {
+        font-family: var(--fl);
+        font-weight: 700;
+        color: var(--orange);
+        font-size: clamp(1.1rem, 1.7vw, 2rem);
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        margin-bottom: 1.4rem;
+      }
+      .cover-sub {
+        font-family: var(--fb);
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.82);
+        font-size: clamp(1.1rem, 1.7vw, 2rem);
+        margin-top: 1.1rem;
+        letter-spacing: 0.02em;
+      }
+      .cover-presenter {
+        font-family: var(--fb);
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: clamp(1rem, 1.4vw, 1.6rem);
+        margin-top: 0.4rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .abs-footer {
+        position: absolute;
+        bottom: 2.2rem;
+        left: 8vw;
+        font-family: var(--fl);
+        font-weight: 700;
+        color: var(--secondary);
+        font-size: 0.7rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      /* ── Problem slide questions ── */
+      .questions {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+        margin-top: 2rem;
+      }
+      .q {
+        font-family: var(--fb);
+        font-weight: 500;
+        font-size: clamp(1.1rem, 1.75vw, 2rem);
+        color: rgba(255, 255, 255, 0.85);
+        padding-left: 1.6rem;
+        position: relative;
+        line-height: 1.45;
+      }
+      .q::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--orange);
+        font-weight: 700;
+      }
+
+      /* ── Image slides ── */
+      .img-stage {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+        min-height: 0;
+        margin-top: 1.2rem;
+      }
+      .img-frame {
+        border: 2px solid var(--orange);
+        background: var(--white);
+        padding: 0.9rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        max-width: 100%;
+      }
+      .img-frame img {
+        max-height: 54vh;
+        max-width: 78vw;
+        object-fit: contain;
+        display: block;
+      }
+      .img-caption {
+        font-family: var(--fb);
+        font-weight: 600;
+        font-style: italic;
+        font-size: clamp(0.85rem, 1.1vw, 1.15rem);
+        color: var(--secondary);
+        text-align: center;
+        max-width: 62vw;
+        margin-top: 0.8rem;
+        line-height: 1.4;
+      }
+
+      /* ── About Me slide ── */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1.8rem 2.2rem;
+        margin-top: 1.4rem;
+      }
+      .about-col {
+        display: flex;
+        flex-direction: column;
+        max-width: 200px;
+      }
+      .about-logo-box {
+        border: 2px solid #c2d4e0;
+        border-radius: 14px;
+        background: var(--white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.9rem 1.4rem;
+        height: 5.5rem;
+      }
+      .about-logo-box img {
+        max-height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+      }
+      .about-role {
+        font-family: var(--fb);
+        font-weight: 700;
+        font-size: clamp(1.1rem, 1.6vw, 1.8rem);
+        color: var(--dark);
+        margin-top: 0.8rem;
+        margin-bottom: 0.45rem;
+      }
+      .about-role--accent {
+        color: var(--orange);
+      }
+      .about-bullets {
+        list-style: disc;
+        padding-left: 1.2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+      .about-bullets li {
+        font-family: var(--fb);
+        font-weight: 500;
+        font-size: clamp(1rem, 1.45vw, 1.6rem);
+        line-height: 1.45;
+        color: var(--secondary);
+      }
+
+      /* ── Navigation ── */
+      #nav {
+        position: fixed;
+        bottom: 1.4rem;
+        right: 1.8rem;
+        z-index: 200;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      #counter {
+        font-family: var(--fl);
+        font-weight: 700;
+        font-size: 0.7rem;
+        color: var(--orange);
+        letter-spacing: 0.12em;
+        min-width: 3.5rem;
+        text-align: center;
+      }
+      .nav-btn {
+        background: none;
+        border: 2px solid var(--orange);
+        color: var(--orange);
+        width: 2.1rem;
+        height: 2.1rem;
+        cursor: pointer;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.15s,
+          color 0.15s;
+        font-family: var(--fb);
+        font-weight: 700;
+      }
+      .nav-btn:hover {
+        background: var(--orange);
+        color: var(--white);
+      }
+      #fullscreen-btn {
+        background: none;
+        border: 2px solid var(--orange);
+        color: var(--orange);
+        width: 2.1rem;
+        height: 2.1rem;
+        cursor: pointer;
+        font-size: 0.85rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.15s, color 0.15s;
+        margin-left: 0.4rem;
+      }
+      #fullscreen-btn:hover {
+        background: var(--orange);
+        color: var(--white);
+      }
+      :fullscreen #fullscreen-btn,
+      :-webkit-full-screen #fullscreen-btn {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════
+     SLIDE 1 — COVER
+═══════════════════════════════════════ -->
+    <div class="slide slide--dark active" id="s1">
+      <h1 class="display">
+        Mastering AI Tools<br />for Academic Success
+      </h1>
+      <br />
+      <p class="cover-year">A Practical Guide to Learning Smarter with AI</p>
+      <p class="cover-year">Mason Tang</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 2 — ABOUT ME
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s2">
+      <h2 class="h1" style="color: var(--orange)">About Me</h2>
+      <div class="about-grid">
+        <div class="about-col">
+          <div class="about-logo-box">
+            <img src="images/studio kairos.png" alt="Studio Kairos" />
+          </div>
+          <p class="about-role">Software Engineer</p>
+          <ul class="about-bullets">
+            <li>Help businesses develop a web presence</li>
+            <li>Websites, custom software, design, SEO, and automation</li>
+          </ul>
+        </div>
+        <div class="about-col">
+          <div class="about-logo-box">
+            <img src="images/school.png" alt="Schools" />
+          </div>
+          <p class="about-role">Educator</p>
+          <ul class="about-bullets">
+            <li>15 years of experience</li>
+            <li>Channelview ISD</li>
+            <li>Lubbock ISD</li>
+          </ul>
+        </div>
+        <div class="about-col">
+          <div class="about-logo-box">
+            <img src="images/clear lake tutor.png" alt="Clear Lake Tutor" />
+          </div>
+          <p class="about-role">Tutor</p>
+          <ul class="about-bullets">
+            <li>Math &amp; science</li>
+            <li>SAT</li>
+            <li>AI</li>
+            <li>Coding</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 3 — TOPICS
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s3">
+      <div class="prefix">
+        <span class="t">What We'll Cover</span>
+      </div>
+      <h2 class="h1">AI-Powered Learning<br />for Every Student</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        For students who want better grades, and parents who want to help
+        them get there.
+      </p>
+      <div class="grid3">
+        <div>
+          <div class="gi-num">01.</div>
+          <div class="gi-title">Why Students Struggle</div>
+        </div>
+        <div>
+          <div class="gi-num">02.</div>
+          <div class="gi-title">How to Learn Efficiently</div>
+        </div>
+        <div>
+          <div class="gi-num">03.</div>
+          <div class="gi-title">How to Use AI to Learn</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 4 — WHY STUDENTS STRUGGLE
+═══════════════════════════════════════ -->
+    <div class="slide slide--dark" id="s4">
+      <h2 class="h1" style="color: var(--white)">
+        <span style="color: var(--orange)">Why do students struggle to learn?</span><br />
+      </h2>
+      <div class="questions">
+        <p class="q">No visual anchors — diagrams, images, or color-coding</p>
+        <p class="q">Not enough worked examples before practice problems</p>
+        <p class="q">
+          No analogies bridging new concepts to something familiar
+        </p>
+        <p class="q">Delayed or vague feedback</p>
+        <p class="q">Too much information, not broken into steps</p>
+        <p class="q">Lack of vocabulary to understand the subject</p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 5 — HOW TO LEARN MORE EFFICIENTLY
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s5">
+      <h2 class="h1">How to Learn More Efficiently</h2>
+      <div class="flist mt2">
+        <p class="fitem">
+          <b>Take notes on paper</b> — the act of writing fires far more
+          neurons than typing or highlighting
+        </p>
+        <p class="fitem">
+          <b>Create stories</b> — we struggle to remember lists or
+          paragraphs, but we remember narratives
+        </p>
+        <p class="fitem">
+          <b>Teach it to someone else</b> — if you can't teach a topic, you
+          don't know it well enough yet
+        </p>
+      </div>
+      <p class="maxim mt3">Understanding sticks when the brain has to work for it.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 6 — MEMORY TRICKS FOR LONG LISTS
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s6">
+      <div class="prefix">
+        <span class="t">Working Memory</span>
+      </div>
+      <h2 class="h1">4–7 Items?<br />Use a Memory Trick.</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        Short-term working memory holds about 4–7 items at once — so long
+        lists need a shortcut.
+      </p>
+      <div class="grid2">
+        <div>
+          <div class="gi-num">01.</div>
+          <div class="gi-title">Acronyms</div>
+          <div class="gi-desc">
+            "Can you provide an acronym for Taxonomic Hierarchy?"
+            (Domain → Kingdom → Phylum → Class → Order → Family → Genus →
+            Species)
+          </div>
+          <p class="maxim mt2" style="font-size: clamp(0.95rem, 1.3vw, 1.3rem)">
+            Dear King Philip Came Over For Good Soup
+          </p>
+        </div>
+        <div>
+          <div class="gi-num">02.</div>
+          <div class="gi-title">Chunking</div>
+          <div class="gi-desc">
+            "Can you chunk cell organelle functions to help me memorize the
+            concept?"
+          </div>
+          <ul
+            style="
+              list-style: disc;
+              padding-left: 1.4rem;
+              margin-top: 0.5rem;
+              display: flex;
+              flex-direction: column;
+              gap: 0.25rem;
+            "
+          >
+            <li class="fitem"><b>Energy:</b> mitochondria, chloroplasts</li>
+            <li class="fitem">
+              <b>Protein-making:</b> ribosomes, rough ER, Golgi
+            </li>
+            <li class="fitem"><b>Storage/waste:</b> vacuole, lysosomes</li>
+            <li class="fitem"><b>Control:</b> nucleus</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 7 — COMPARISON: TABLE
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s7">
+      <div class="prefix">
+        <span class="t">Comparing Concepts</span>
+      </div>
+      <h2 class="h1">When Two Ideas<br />Look Alike</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        Ask AI for a side-by-side table.
+      </p>
+      <div class="img-stage">
+        <div class="img-frame">
+          <img
+            src="images/Pasted image 20260703120941.png"
+            alt="Table comparing velocity vs acceleration"
+          />
+        </div>
+        <p class="img-caption">
+          "Can you give me a table to compare velocity vs. acceleration?"
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 8 — COMPARISON: VENN DIAGRAM
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s8">
+      <div class="prefix">
+        <span class="t">Comparing Concepts</span>
+      </div>
+      <h2 class="h1">When Two Ideas<br />Overlap</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        Ask AI for a Venn diagram.
+      </p>
+      <div class="img-stage">
+        <div class="img-frame">
+          <img
+            src="images/Pasted image 20260703121501.png"
+            alt="Venn diagram comparing scalar vs vector"
+          />
+        </div>
+        <p class="img-caption">
+          "Can you give me a Venn diagram to compare scalar vs. vector?"
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 9 — MEMORIZE A FEW RULES
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s9">
+      <div class="prefix">
+        <span class="t">Memorable Rules</span>
+      </div>
+      <h2 class="h1">Turn Rules<br />Into a Story</h2>
+      <div class="flist mt2">
+        <p class="fitem">
+          <b>Fractions</b> — "Can you create a short story to help me
+          remember the rules of adding, subtracting, multiplying, and
+          dividing fractions?"
+        </p>
+        <p class="fitem">
+          <b>Factoring</b> — "Can you create a short story with soccer to
+          help me remember the rules of factoring in algebra?"
+        </p>
+      </div>
+      <p class="maxim mt3">A rule you can picture is a rule you remember.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 10 — VISUAL REPRESENTATION: ERD
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s10">
+      <div class="prefix">
+        <span class="t">Visual Representation</span>
+      </div>
+      <h2 class="h1">Draw It Out</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        If a test asks you to identify or draw something, study with
+        AI-generated images.
+      </p>
+      <div class="img-stage">
+        <div class="img-frame">
+          <img
+            src="images/Pasted image 20260703160445.png"
+            alt="ERD diagram for a finance app with users, budgets, and finances tables"
+          />
+        </div>
+        <p class="img-caption">
+          "Can you create an ERD diagram with relationships for a finance app
+          that has only users, budgets, and finances tables?"
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 11 — VISUAL REPRESENTATION: LEWIS DOT
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s11">
+      <div class="prefix">
+        <span class="t">Visual Representation</span>
+      </div>
+      <h2 class="h1">Draw It Out</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        Works just as well for a single diagram as a full ERD.
+      </p>
+      <div class="img-stage">
+        <div class="img-frame">
+          <img
+            src="images/Pasted image 20260703160650.png"
+            alt="Lewis Dot structure of Nitrate"
+          />
+        </div>
+        <p class="img-caption">"Draw Lewis Dot structure of Nitrate"</p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 12 — VOCABULARY
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s12">
+      <div class="prefix">
+        <span class="t">Vocabulary</span>
+      </div>
+      <h2 class="h1">The #1 Reason<br />Students Struggle</h2>
+      <div class="grid3">
+        <div>
+          <div class="gi-num">01.</div>
+          <div class="gi-title">Too Difficult</div>
+          <div class="gi-desc">
+            "Can you explain MCP to me like a 5th grader?"
+          </div>
+        </div>
+        <div>
+          <div class="gi-num">02.</div>
+          <div class="gi-title">Too Simplistic</div>
+          <div class="gi-desc">
+            "Can you give me the scientific definition of matter?"
+          </div>
+        </div>
+        <div>
+          <div class="gi-num">03.</div>
+          <div class="gi-title">Needs an Example</div>
+          <div class="gi-desc">
+            "Can you give me real life examples of chemical changes?"
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 13 — COMPLICATED CONCEPTS
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s13">
+      <div class="prefix">
+        <span class="t">Complex Concepts</span>
+      </div>
+      <h2 class="h1">Break It<br />Into Steps</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        "What is the best way to memorize the brachial plexus?"
+      </p>
+      <div class="grid2">
+        <div class="flist" style="margin-top: 0.6rem">
+          <p class="fitem"><b>1.</b> Learn the mnemonic for the layers</p>
+          <p class="fitem">
+            <b>2.</b> Build it layer by layer, not all at once
+          </p>
+          <p class="fitem">
+            <b>3.</b> Use "Lateral, Posterior, Medial" logic for the cords →
+            branches step
+          </p>
+          <p class="fitem"><b>4.</b> Draw it from memory, repeatedly</p>
+          <p class="fitem">
+            <b>5.</b> Anchor branches to function/muscles, not just names
+          </p>
+          <p class="fitem"><b>6.</b> Test yourself with blank templates</p>
+        </div>
+        <div class="img-frame" style="align-self: center">
+          <img
+            src="images/Pasted image 20260703165405.png"
+            alt="Diagram of the brachial plexus"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 14 — REVIEW FOR A TEST
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s14">
+      <div class="prefix">
+        <span class="t">Test Prep</span>
+      </div>
+      <h2 class="h1">Build a Cheat Sheet</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        "Create a cheat sheet with the following topics: matter, elements vs.
+        compounds, mixtures, separation techniques..." — built as a Word doc
+        or HTML page.
+      </p>
+      <div class="img-stage">
+        <div class="img-frame">
+          <img
+            src="images/Pasted image 20260703165614.png"
+            alt="Chemistry cheat sheet covering matter, elements vs compounds, mixtures, and separation techniques"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 15 — HOMESCHOOL / NEW SUBJECT
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s15">
+      <div class="prefix">
+        <span class="t">For Parents &amp; New Learners</span>
+      </div>
+      <h2 class="h1">Learn Any Subject<br />From Scratch</h2>
+      <div class="flist mt2">
+        <p class="fitem">
+          <b>Build a curriculum</b> — "Can you create a curriculum for 10th
+          grade chemistry?"
+        </p>
+        <p class="fitem">
+          <b>Teach each unit</b> — use AI to explain the specific topic for
+          every unit
+        </p>
+        <p class="fitem">
+          <b>Watch YouTube videos</b> — over the topic for a second
+          explanation
+        </p>
+        <p class="fitem">
+          <b>Practice with worksheets</b> — Google the topic (e.g.,
+          "chemistry moles worksheet pdf")
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 16 — ACTIVE LEARNING (NOTEBOOKLM)
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s16">
+      <div class="prefix">
+        <span class="t">Active Learning</span>
+      </div>
+      <h2 class="h1">Turn Notes Into<br />a Study Tool</h2>
+      <p class="body mt1" style="color: var(--secondary)">
+        NotebookLM from Google keeps AI grounded in only your material.
+      </p>
+      <div class="flist mt2">
+        <p class="fitem">
+          <b>Upload your notes</b> — it will only use information from what
+          you've given it
+        </p>
+        <p class="fitem">
+          <b>Generate flashcards and quizzes</b> — built directly from your
+          own notes
+        </p>
+      </div>
+      <p class="maxim mt3">Your notes become your tutor.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 17 — MATH
+═══════════════════════════════════════ -->
+    <div class="slide slide--dark" id="s17">
+      <h2 class="h1" style="color: var(--white)">
+        <span style="color: var(--orange)">Math:</span><br />Snap a
+        Photo.<br />Get the Steps.
+      </h2>
+      <p class="body mt2" style="color: rgba(255, 255, 255, 0.85)">
+        Take a screenshot or photo of the problem, then ask:
+      </p>
+      <p class="maxim mt2">
+        "Can you explain this math problem step by step?"
+      </p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 18 — SUMMARY
+═══════════════════════════════════════ -->
+    <div class="slide slide--cream" id="s18">
+      <div class="prefix">
+        <span class="t">Summary</span>
+      </div>
+      <h2 class="h1">Seven Tools for<br />Smarter Studying</h2>
+      <div class="grid3">
+        <div>
+          <div class="gi-num">01.</div>
+          <div class="gi-title">Acronyms</div>
+          <div class="gi-desc">Memorize long lists</div>
+        </div>
+        <div>
+          <div class="gi-num">02.</div>
+          <div class="gi-title">Tables</div>
+          <div class="gi-desc">Compare similar concepts</div>
+        </div>
+        <div>
+          <div class="gi-num">03.</div>
+          <div class="gi-title">Stories</div>
+          <div class="gi-desc">Understand a concept more deeply</div>
+        </div>
+        <div>
+          <div class="gi-num">04.</div>
+          <div class="gi-title">AI Images</div>
+          <div class="gi-desc">Memorize visual concepts</div>
+        </div>
+        <div>
+          <div class="gi-num">05.</div>
+          <div class="gi-title">Complicated Concepts</div>
+          <div class="gi-desc">Ask AI for the best way to memorize it</div>
+        </div>
+        <div>
+          <div class="gi-num">06.</div>
+          <div class="gi-title">Review for a Test</div>
+          <div class="gi-desc">Flashcards, quizzes, and cheat sheets</div>
+        </div>
+        <div>
+          <div class="gi-num">07.</div>
+          <div class="gi-title">Math</div>
+          <div class="gi-desc">Explain this problem step by step</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     SLIDE 19 — WAYS TO CONNECT
+═══════════════════════════════════════ -->
+    <div class="slide slide--dark" id="s19">
+      <h1 class="display">Let's Build<br />Together.</h1>
+      <div
+        class="contact-links"
+        style="
+          display: flex;
+          flex-direction: column;
+          gap: 0.55rem;
+          margin-top: 1.8rem;
+        "
+      >
+        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          clearlaketutor.com
+        </p>
+        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          masontang@aol.com
+        </p>
+        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          linkedin.com/in/mason-tang-87696b65
+        </p>
+        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          Presentation URL — https://masontangnr.github.io/education/
+        </p>
+      </div>
+      <p class="maxim" style="margin-top: 2.5rem">
+        GO SLOW. STAY CURIOUS. BUILD THINGS THAT MATTER.
+      </p>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════ -->
+    <nav id="nav">
+      <button class="nav-btn" id="prev">&#8592;</button>
+      <span id="counter">1 / 19</span>
+      <button class="nav-btn" id="next">&#8594;</button>
+      <button id="fullscreen-btn" title="Enter fullscreen">&#x26F6;</button>
+    </nav>
+
+    <script>
+      let cur = 0;
+      const slides = document.querySelectorAll(".slide");
+      const counter = document.getElementById("counter");
+      const total = slides.length;
+
+      function goTo(n) {
+        slides[cur].classList.remove("active");
+        cur = Math.max(0, Math.min(n, total - 1));
+        slides[cur].classList.add("active");
+        counter.textContent = cur + 1 + " / " + total;
+        document.getElementById("prev").disabled = cur === 0;
+        document.getElementById("next").disabled = cur === total - 1;
+      }
+
+      document
+        .getElementById("prev")
+        .addEventListener("click", () => goTo(cur - 1));
+      document
+        .getElementById("next")
+        .addEventListener("click", () => goTo(cur + 1));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === " ") {
+          e.preventDefault();
+          goTo(cur + 1);
+        }
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          goTo(cur - 1);
+        }
+      });
+
+      goTo(0);
+
+      document.getElementById("fullscreen-btn").addEventListener("click", () => {
+        const el = document.documentElement;
+        if (el.requestFullscreen) el.requestFullscreen();
+        else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+      });
+    </script>
+  </body>
+</html>
