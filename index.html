@@ -169,6 +169,15 @@
         padding-left: 1.2rem;
       }
 
+      /* ── Slide 4 overrides ── */
+      #s4 {
+        justify-content: flex-start;
+      }
+      #s4 .questions p {
+        font-size: 26px;
+        padding-left:39px; 
+      }
+
       /* ── 2-col grid ── */
       .grid2 {
         display: grid;
@@ -411,7 +420,9 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        transition: background 0.15s, color 0.15s;
+        transition:
+          background 0.15s,
+          color 0.15s;
         margin-left: 0.4rem;
       }
       #fullscreen-btn:hover {
@@ -429,9 +440,7 @@
      SLIDE 1 — COVER
 ═══════════════════════════════════════ -->
     <div class="slide slide--dark active" id="s1">
-      <h1 class="display">
-        Mastering AI Tools<br />for Academic Success
-      </h1>
+      <h1 class="display">Mastering AI Tools<br />for Academic Success</h1>
       <br />
       <p class="cover-year">A Practical Guide to Learning Smarter with AI</p>
       <p class="cover-year">Mason Tang</p>
@@ -488,8 +497,8 @@
       </div>
       <h2 class="h1">AI-Powered Learning<br />for Every Student</h2>
       <p class="body mt1" style="color: var(--secondary)">
-        For students who want better grades, and parents who want to help
-        them get there.
+        For students who want better grades, and parents who want to help them
+        get there.
       </p>
       <div class="grid3">
         <div>
@@ -512,7 +521,9 @@
 ═══════════════════════════════════════ -->
     <div class="slide slide--dark" id="s4">
       <h2 class="h1" style="color: var(--white)">
-        <span style="color: var(--orange)">Why do students struggle to learn?</span><br />
+        <span style="color: var(--orange)"
+          >Why do students struggle to learn?</span
+        ><br />
       </h2>
       <div class="questions">
         <p class="q">No visual anchors — diagrams, images, or color-coding</p>
@@ -533,19 +544,21 @@
       <h2 class="h1">How to Learn More Efficiently</h2>
       <div class="flist mt2">
         <p class="fitem">
-          <b>Take notes on paper</b> — the act of writing fires far more
-          neurons than typing or highlighting
+          <b>Take notes on paper</b> — the act of writing fires far more neurons
+          than typing or highlighting
         </p>
         <p class="fitem">
-          <b>Create stories</b> — we struggle to remember lists or
-          paragraphs, but we remember narratives
+          <b>Create stories</b> — we struggle to remember lists or paragraphs,
+          but we remember narratives
         </p>
         <p class="fitem">
           <b>Teach it to someone else</b> — if you can't teach a topic, you
           don't know it well enough yet
         </p>
       </div>
-      <p class="maxim mt3">Understanding sticks when the brain has to work for it.</p>
+      <p class="maxim mt3">
+        Understanding sticks when the brain has to work for it.
+      </p>
     </div>
 
     <!-- ═══════════════════════════════════════
@@ -557,17 +570,16 @@
       </div>
       <h2 class="h1">4–7 Items?<br />Use a Memory Trick.</h2>
       <p class="body mt1" style="color: var(--secondary)">
-        Short-term working memory holds about 4–7 items at once — so long
-        lists need a shortcut.
+        Short-term working memory holds about 4–7 items at once — so long lists
+        need a shortcut.
       </p>
       <div class="grid2">
         <div>
           <div class="gi-num">01.</div>
           <div class="gi-title">Acronyms</div>
           <div class="gi-desc">
-            "Can you provide an acronym for Taxonomic Hierarchy?"
-            (Domain → Kingdom → Phylum → Class → Order → Family → Genus →
-            Species)
+            "Can you provide an acronym for Taxonomic Hierarchy?" (Domain →
+            Kingdom → Phylum → Class → Order → Family → Genus → Species)
           </div>
           <p class="maxim mt2" style="font-size: clamp(0.95rem, 1.3vw, 1.3rem)">
             Dear King Philip Came Over For Good Soup
@@ -659,13 +671,13 @@
       <h2 class="h1">Turn Rules<br />Into a Story</h2>
       <div class="flist mt2">
         <p class="fitem">
-          <b>Fractions</b> — "Can you create a short story to help me
-          remember the rules of adding, subtracting, multiplying, and
-          dividing fractions?"
+          <b>Fractions</b> — "Can you create a short story to help me remember
+          the rules of adding, subtracting, multiplying, and dividing
+          fractions?"
         </p>
         <p class="fitem">
-          <b>Factoring</b> — "Can you create a short story with soccer to
-          help me remember the rules of factoring in algebra?"
+          <b>Factoring</b> — "Can you create a short story with soccer to help
+          me remember the rules of factoring in algebra?"
         </p>
       </div>
       <p class="maxim mt3">A rule you can picture is a rule you remember.</p>
@@ -798,8 +810,8 @@
       <h2 class="h1">Build a Cheat Sheet</h2>
       <p class="body mt1" style="color: var(--secondary)">
         "Create a cheat sheet with the following topics: matter, elements vs.
-        compounds, mixtures, separation techniques..." — built as a Word doc
-        or HTML page.
+        compounds, mixtures, separation techniques..." — built as a Word doc or
+        HTML page.
       </p>
       <div class="img-stage">
         <div class="img-frame">
@@ -829,12 +841,11 @@
           every unit
         </p>
         <p class="fitem">
-          <b>Watch YouTube videos</b> — over the topic for a second
-          explanation
+          <b>Watch YouTube videos</b> — over the topic for a second explanation
         </p>
         <p class="fitem">
-          <b>Practice with worksheets</b> — Google the topic (e.g.,
-          "chemistry moles worksheet pdf")
+          <b>Practice with worksheets</b> — Google the topic (e.g., "chemistry
+          moles worksheet pdf")
         </p>
       </div>
     </div>
@@ -856,8 +867,8 @@
           you've given it
         </p>
         <p class="fitem">
-          <b>Generate flashcards and quizzes</b> — built directly from your
-          own notes
+          <b>Generate flashcards and quizzes</b> — built directly from your own
+          notes
         </p>
       </div>
       <p class="maxim mt3">Your notes become your tutor.</p>
@@ -868,15 +879,13 @@
 ═══════════════════════════════════════ -->
     <div class="slide slide--dark" id="s17">
       <h2 class="h1" style="color: var(--white)">
-        <span style="color: var(--orange)">Math:</span><br />Snap a
-        Photo.<br />Get the Steps.
+        <span style="color: var(--orange)">Math:</span><br />Snap a Photo.<br />Get
+        the Steps.
       </h2>
       <p class="body mt2" style="color: rgba(255, 255, 255, 0.85)">
         Take a screenshot or photo of the problem, then ask:
       </p>
-      <p class="maxim mt2">
-        "Can you explain this math problem step by step?"
-      </p>
+      <p class="maxim mt2">"Can you explain this math problem step by step?"</p>
     </div>
 
     <!-- ═══════════════════════════════════════
@@ -940,20 +949,114 @@
           margin-top: 1.8rem;
         "
       >
-        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <p
+          class="body"
+          style="
+            color: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+          "
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="flex-shrink: 0"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path
+              d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+            />
+          </svg>
           clearlaketutor.com
         </p>
-        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <p
+          class="body"
+          style="
+            color: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+          "
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="flex-shrink: 0"
+          >
+            <path
+              d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+            />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
           masontang@aol.com
         </p>
-        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <p
+          class="body"
+          style="
+            color: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+          "
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            style="flex-shrink: 0"
+          >
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+            />
+          </svg>
           linkedin.com/in/mason-tang-87696b65
         </p>
-        <p class="body" style="color: rgba(255, 255, 255, 0.85); display: flex; align-items: center; gap: 0.55rem;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        <p
+          class="body"
+          style="
+            color: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+          "
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="flex-shrink: 0"
+          >
+            <path
+              d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+            />
+            <path
+              d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+            />
+          </svg>
           Presentation URL — https://masontangnr.github.io/education/
         </p>
       </div>
@@ -1007,11 +1110,13 @@
 
       goTo(0);
 
-      document.getElementById("fullscreen-btn").addEventListener("click", () => {
-        const el = document.documentElement;
-        if (el.requestFullscreen) el.requestFullscreen();
-        else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
-      });
+      document
+        .getElementById("fullscreen-btn")
+        .addEventListener("click", () => {
+          const el = document.documentElement;
+          if (el.requestFullscreen) el.requestFullscreen();
+          else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+        });
     </script>
   </body>
 </html>
