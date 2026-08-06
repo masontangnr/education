@@ -4,10 +4,10 @@ Slide 1
 Slide 2
 1. My wife and I started two businesses. I am a software enginner. The first business is Studio Kairos and we build websites and custom software.
 2. I have been an educator for 15 years.
-3. Our second business is Clear Lake Tutor. We tutor in Math, Science, SAT, AI and Coding.
+3. Our second business is Clear Lake Tutor. We offer private tutoring in Math, Science, SAT, AI and Coding.
 
 Slide 3
-1. For today presentation, we will cover AI Powered learning for every student. This is for students who want better grades or parents that want to help them learn more efficiently. We will learn why do students struggle, how to learn efficiently and how to use AI to learn 
+1. For today presentation, we will cover AI Powered learning for every student. This is for students who want better grades or parents that want to help them learn more efficiently. We will learn why do students struggle, how to learn more efficiently and how to use AI to learn 
 
 Slide 4 
 1. Why do students struggle to learn? 
@@ -20,7 +20,7 @@ Slide 4
 8. AI can help with all of the issues above to allow students to learn more efficiently. 
 
 Slide 5 
-1. The question is How to learn more efficiently 
+1. The question is How to learn more efficiently. These are the four steps.
 2. Take notes on paper — the act of writing fires far more neurons than typing or reading
 3. Create stories — we struggle to remember lists or paragraphs, but we remember stories
 4. Practice Active Learning — create flashcards, quizzes, and practice problems to test your knowledge
